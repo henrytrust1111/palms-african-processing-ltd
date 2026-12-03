@@ -6595,7 +6595,8 @@ main[data-landing-page] .value-chain-card h3 {
 }
 
 main[data-landing-page] .value-chain-title-char { display: inline-block; }
-main[data-landing-page] .value-chain-title-word { display: inline-block; white-space: nowrap; }
+main[data-landing-page] .value-chain-title-word { display: inline-block; margin-right: .28em; white-space: nowrap; }
+main[data-landing-page] .value-chain-title-word:last-child { margin-right: 0; }
 main[data-landing-page] .value-chain-card:hover .value-chain-title-char { animation: value-chain-wave .8s calc(var(--char-index) * 45ms) cubic-bezier(.2,.8,.2,1); }
 
 main[data-landing-page] .value-chain-card > p {
@@ -6867,7 +6868,8 @@ main[data-landing-page] .process-showcase-card h3 {
 }
 
 main[data-landing-page] .process-title-char { display: inline-block; }
-main[data-landing-page] .process-title-word { display: inline-block; white-space: nowrap; }
+main[data-landing-page] .process-title-word { display: inline-block; margin-right: .28em; white-space: nowrap; }
+main[data-landing-page] .process-title-word:last-child { margin-right: 0; }
 main[data-landing-page] .process-showcase-card:hover .process-title-char { animation: process-wave .8s calc(var(--char-index) * 40ms) cubic-bezier(.2,.8,.2,1); }
 main[data-landing-page] .process-showcase-card > p { margin: 0; color: inherit; font-family: var(--font-sans); font-size: clamp(14px, 1vw, 16px); line-height: 1.75; }
 main[data-landing-page] .process-description-word { display: inline-block; margin-right: .28em; }
